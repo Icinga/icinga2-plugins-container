@@ -25,4 +25,5 @@ CMD set -e; \
         [ "$c" = ssl_cert ] || perl -c "check_$c"; \
         "./check_$c" --version || true; \
         echo; \
-    done
+    done; \
+    ! ./check_ssl_cert --file /usr/share/ca-certificates/mozilla/ISRG_Root_X1.crt 2>&1 | tee /dev/stderr | grep -q UNKNOWN
