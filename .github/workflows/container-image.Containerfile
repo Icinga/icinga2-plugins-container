@@ -19,6 +19,12 @@ RUN --mount=from=plugins,target=/plugins \
     rm -rf /var/lib/apt/lists/*
 
 WORKDIR /usr/lib/nagios/plugins
+
+RUN set -e; \
+    for c in mssql_health nwc_health postgres.pl; do \
+        perl -c "check_$c"; \
+    done
+
 CMD set -e; \
     for c in mssql_health nwc_health postgres.pl ssl_cert; do \
         test -x "check_$c"; \
