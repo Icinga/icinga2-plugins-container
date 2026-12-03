@@ -22,6 +22,7 @@ WORKDIR /usr/lib/nagios/plugins
 CMD set -e; \
     for c in mssql_health nwc_health postgres.pl ssl_cert; do \
         test -x "check_$c"; \
+        [ "$c" = ssl_cert ] || perl -c "check_$c"; \
         "./check_$c" --version || true; \
         echo; \
     done
