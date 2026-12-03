@@ -68,6 +68,8 @@ libfile-slurp-perl
 libjson-perl
 libjson-xs-perl
 openssl
+perl
+postgresql-client
 EOF
 
 WORKDIR /sbom
