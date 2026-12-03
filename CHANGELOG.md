@@ -20,7 +20,7 @@ Types of changes:
 -->
 
 ### Fixed
-- `check_postgres`: install missing runtime dependency `perl`.
+- `check_postgres`: install missing runtime dependencies `perl` and `postgresql-client`.
 
 ## 0.3.0 - 2026-11-20
 ### Changed
