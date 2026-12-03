@@ -19,6 +19,9 @@ Types of changes:
 - Security    in case of vulnerabilities
 -->
 
+### Fixed
+- `check_postgres`: install missing runtime dependency `perl`.
+
 ## 0.3.0 - 2026-11-20
 ### Changed
 - Image tags now suffix the Debian version, e.g., `1.2.3-trixie`.
