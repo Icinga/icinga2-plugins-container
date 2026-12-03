@@ -18,6 +18,8 @@ Types of changes:
 - Fixed       for any bug fixes.
 - Security    in case of vulnerabilities
 -->
+### Added
+- Configure Renovate to automate check version updates.
 
 ### Fixed
 - `check_postgres`: install missing runtime dependencies `perl` and `postgresql-client`.
