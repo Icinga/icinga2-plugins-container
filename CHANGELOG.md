@@ -18,6 +18,8 @@ Types of changes:
 - Fixed       for any bug fixes.
 - Security    in case of vulnerabilities
 -->
+
+## 0.4.0 - 2026-12-08
 ### Changed
 - Update `check_ssl_cert` from 2.103.6 to 2.103.8.
 
