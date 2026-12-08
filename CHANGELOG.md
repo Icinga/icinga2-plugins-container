@@ -18,6 +18,8 @@ Types of changes:
 - Fixed       for any bug fixes.
 - Security    in case of vulnerabilities
 -->
+### Changed
+- Update `check_ssl_cert` from 2.103.6 to 2.103.8.
 
 ### Fixed
 - `check_postgres`: install missing runtime dependencies `perl` and `postgresql-client`.

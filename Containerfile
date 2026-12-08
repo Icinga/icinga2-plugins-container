@@ -11,8 +11,8 @@ ENV CHECK_MSSQL_HEALTH_REF=937f4f0aa7af90506924cb2b772e092e6538b348
 ENV CHECK_NWC_HEALTH_REF=22fcf6b5877e2e503316fed500581d538ae8cfea
 # check_postgres <https://github.com/bucardo/check_postgres/tags>: 2.26.0
 ENV CHECK_POSTGRES_REF=d0bba94836b2029109c487ed0f800fecd61ab2e9
-# check_ssl_cert <https://github.com/matteocorti/check_ssl_cert/tags>: 2.103.6
-ENV CHECK_SSL_CERT_REF=7ed2abf7419e615c1e72c3ab7805a9ad4ecead1c
+# check_ssl_cert <https://github.com/matteocorti/check_ssl_cert/tags>: 2.103.8
+ENV CHECK_SSL_CERT_REF=a4802ec5f146f8088f1d4cce9d29efe242f8c2e7
 
 RUN apt-get update && \
     apt-get upgrade -y && \
